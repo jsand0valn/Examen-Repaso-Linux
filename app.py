@@ -1,7 +1,7 @@
 import streamlit as st
 
 # Configuración de página
-st.set_page_config(page_title="Master Linux Exam 80Q", page_icon="🐧", layout="wide")
+st.set_page_config(page_title="Examen Repaso Linux", page_icon="🐧", layout="wide")
 
 # BANCO DE 80 PREGUNTAS
 banco_preguntas = [
